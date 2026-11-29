@@ -158,6 +158,8 @@
 
   .project.feature { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
   .project.feature h3 { font-size: clamp(24px, 3vw, 32px); margin-top: 0; }
+  .project.feature.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); }
+  .project.feature.flip .shot { order: 2; }
   .project.feature p { font-size: 16px; }
 
   /* CONTACT */
@@ -192,6 +194,8 @@
     .hero-grid, .contact-grid, .project.feature { grid-template-columns: 1fr; }
     .projects { grid-template-columns: 1fr; gap: 48px; }
     .project.feature h3 { margin-top: 20px; }
+    .project.feature.flip { grid-template-columns: 1fr; }
+    .project.feature.flip .shot { order: 0; }
     .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .row { grid-template-columns: 1fr; gap: 10px; }
     .menu-btn { display: inline-grid; place-items: center; }
@@ -278,6 +282,25 @@
           <div class="plinks">
             <a href="https://reyhane80.github.io/mahtab-fashion-demo/" target="_blank" rel="noopener" class="plink"><span class="t" data-fa="نمونه زنده" data-en="Live demo">نمونه زنده</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
             <a href="https://github.com/reyhane80/mahtab-fashion-demo" target="_blank" rel="noopener" class="plink"><span class="t" data-fa="کد در گیت‌هاب" data-en="Code on GitHub">کد در گیت‌هاب</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Jashnvareh (includes the Shab-e Chelleh / Yalda landing) -->
+      <article class="project feature flip">
+        <a class="shot" href="https://reyhane80.github.io/jashnvareh-demo/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <figure class="frame"><div class="frame-bar"><i></i><i></i><i></i></div><img src="images/jashnvareh.webp" alt="" width="880" height="550" loading="lazy"></figure>
+        </a>
+        <div>
+          <h3 class="t" data-fa="جشنواره — ۱۶ لندینگ کمپین فروش، از شب‌چله تا کریسمس" data-en="Jashnvareh — 16 Campaign Landing Pages, from Yalda to Christmas">جشنواره — ۱۶ لندینگ کمپین فروش، از شب‌چله تا کریسمس</h3>
+          <p class="t"
+            data-fa="مجموعه‌ای از ۱۶ لندینگ فروش آماده برای مناسبت‌ها و کمپین‌های فصلی: شب‌چله، نوروز، بلک‌فرایدی، روز مادر، کریسمس و بیشتر. هر لندینگ طراحی، رنگ و فونت اختصاصی دارد و سبد خرید، شمارنده معکوس و دریافت سفارش از طریق واتس‌اپ یا ایمیل را شامل می‌شود."
+            data-en="Sixteen ready-made sales landing pages for seasonal campaigns: Yalda, Nowruz, Black Friday, Mother's Day, Christmas and more. Each page has its own design, colours and typeface, with a cart, a countdown timer, and order delivery by WhatsApp or email.">مجموعه‌ای از ۱۶ لندینگ فروش آماده برای مناسبت‌ها و کمپین‌های فصلی: شب‌چله، نوروز، بلک‌فرایدی، روز مادر، کریسمس و بیشتر. هر لندینگ طراحی، رنگ و فونت اختصاصی دارد و سبد خرید، شمارنده معکوس و دریافت سفارش از طریق واتس‌اپ یا ایمیل را شامل می‌شود.</p>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>RTL</li></ul>
+          <div class="plinks">
+            <a href="https://reyhane80.github.io/jashnvareh-demo/" target="_blank" rel="noopener" class="plink"><span class="t" data-fa="نمونه زنده" data-en="Live demo">نمونه زنده</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
+            <a href="https://reyhane80.github.io/jashnvareh-demo/01-yalda-nuts.html" target="_blank" rel="noopener" class="plink"><span class="t" data-fa="لندینگ شب‌چله" data-en="Yalda landing">لندینگ شب‌چله</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
+            <a href="https://github.com/reyhane80/jashnvareh-demo" target="_blank" rel="noopener" class="plink"><span class="t" data-fa="کد در گیت‌هاب" data-en="Code on GitHub">کد در گیت‌هاب</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12L12 4M5.5 4H12v6.5"/></svg></a>
           </div>
         </div>
       </article>
